@@ -101,42 +101,7 @@ This helps the system scale better because the app does not need to hit PostgreS
 - Matching Service: `8081`
 - Redis: `6379`
 
-## Environment
 
-### `api-gateway/.env`
-
-```env
-API_GATEWAY_PORT=8080
-DATABASE_URL=postgres://...
-JWT_SECRET=your-secret
-FRONTEND_ORIGIN=http://localhost:5173
-```
-
-### `matching-service/.env`
-
-```env
-PORT=8081
-DATABASE_URL=postgres://...
-REDIS_URL=redis://localhost:6379
-FRONTEND_ORIGIN=http://localhost:5173
-```
-
-### `frontend/.env`
-
-Copy [`frontend/.env.example`](/Users/apurva/Development/real-time-matching-system/frontend/.env.example)
-
-```env
-VITE_API_URL=http://localhost:8080
-VITE_MATCHING_URL=http://localhost:8081
-```
-
-## Install
-
-```bash
-cd api-gateway && npm install
-cd ../matching-service && npm install
-cd ../frontend && npm install
-```
 
 ## Run Locally
 
